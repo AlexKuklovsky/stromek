@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200">
+  <!-- Simple decorative balls placed roughly on the tree -->
+  <g fill-opacity="0.95">
+    <circle cx="400" cy="420" r="28" fill="#e74c3c" />
+    <circle cx="340" cy="520" r="26" fill="#f1c40f" />
+    <circle cx="460" cy="580" r="24" fill="#3498db" />
+    <circle cx="300" cy="760" r="30" fill="#9b59b6" />
+    <circle cx="500" cy="760" r="30" fill="#2ecc71" />
+  </g>
+</svg>

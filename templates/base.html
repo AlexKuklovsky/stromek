@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{% block title %}Stromek{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+  <meta name="description" content="Základní šablona pro aplikaci Stromek">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="/">Stromek</a>
+    </nav>
+  </header>
+
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer>
+    <small>&copy; {{ current_year if current_year is defined else '' }} Stromek</small>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,69 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ title }}{% endblock %}
+
+{% block content %}
+  <header>
+    <h1>{{ title }}</h1>
+  </header>
+  <section>
+    <p>{{ message }}</p>
+
+    <div class="tree-container" aria-hidden="false">
+      <img class="base-tree" src="{{ url_for('static', filename='images/tree.jpg') }}" alt="Stromek">
+      <img id="overlay-balls" class="overlay" src="{{ url_for('static', filename='images/balls.png') }}" alt="koule" />
+      <img id="overlay-chain" class="overlay" src="{{ url_for('static', filename='images/chain.png') }}" alt="řetěz" />
+      <img id="overlay-candles" class="overlay" src="{{ url_for('static', filename='images/candles.png') }}" alt="svíčky" />
+      <figcaption>Stromek</figcaption>
+    </div>
+
+    <form method="get">
+      <fieldset>
+        <legend>Vyber dekorace</legend>
+        <label>
+          <input type="checkbox" name="decorations" value="balls" {% if 'balls' in selections %}checked{% endif %}>
+          Koule
+        </label>
+        <label>
+          <input type="checkbox" name="decorations" value="chain" {% if 'chain' in selections %}checked{% endif %}>
+          Řetěz
+        </label>
+        <label>
+          <input type="checkbox" name="decorations" value="candles" {% if 'candles' in selections %}checked{% endif %}>
+          Svíčky
+        </label>
+      </fieldset>
+      <button type="submit">Odeslat</button>
+    </form>
+
+    {% if selections %}
+      <p>Vybráno: {{ selections | join(', ') }}</p>
+    {% endif %}
+  </section>
+  <script>
+    // Toggle overlay images to match checked boxes
+    document.addEventListener('DOMContentLoaded', function () {
+      const map = {
+        'balls': document.getElementById('overlay-balls'),
+        'chain': document.getElementById('overlay-chain'),
+        'candles': document.getElementById('overlay-candles')
+      };
+
+      function updateOverlays() {
+        // find all checkboxes named 'decorations'
+        const boxes = document.querySelectorAll('input[name="decorations"]');
+        boxes.forEach(box => {
+          const overlay = map[box.value];
+          if (!overlay) return;
+          if (box.checked) overlay.classList.add('show'); else overlay.classList.remove('show');
+        });
+      }
+
+      // wire change events
+      document.querySelectorAll('input[name="decorations"]').forEach(cb => cb.addEventListener('change', updateOverlays));
+
+      // initial sync on page load
+      updateOverlays();
+    });
+  </script>
+{% endblock %}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200">
+  <!-- Simple candles placed on branches -->
+  <g>
+    <rect x="380" y="480" width="8" height="36" fill="#ffffff" />
+    <rect x="320" y="620" width="8" height="36" fill="#ffffff" />
+    <rect x="460" y="640" width="8" height="36" fill="#ffffff" />
+    <!-- flames -->
+    <path d="M384 472 C388 464, 396 464, 400 472 C396 468, 388 468, 384 472 Z" fill="#f39c12" />
+    <path d="M324 612 C328 604, 336 604, 340 612 C336 608, 328 608, 324 612 Z" fill="#f39c12" />
+    <path d="M464 632 C468 624, 476 624, 480 632 C476 628, 468 628, 464 632 Z" fill="#f39c12" />
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200">
+  <!-- Simple chain (garland) across the tree -->
+  <g fill="none" stroke="#e67e22" stroke-width="12" stroke-linecap="round">
+    <path d="M160 360 C260 300, 420 360, 520 300" />
+    <path d="M120 520 C260 460, 460 520, 620 460" />
+    <path d="M160 720 C260 660, 420 720, 520 660" />
+  </g>
+</svg>
